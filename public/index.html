@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Felsökaren – hitta felet i systemet</title>
+<meta name="description" content="Mobilnät, elnät, vatten, järnväg och internet: hitta delen som gör jobbet och delen som är trasig. Teknik åk 7–9, femton uppgifter i tre nivåer.">
+<meta property="og:title" content="Felsökaren – hitta felet i systemet">
+<meta property="og:description" content="Femton uppgifter om delarna i tekniska system – och om att hitta felet på rätt ställe. Teknik åk 7–9.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://felsokaren.shipholm.dev/kort.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://felsokaren.shipholm.dev/">
+<meta name="skolappar:kotten" content="top-left">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-09">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+
+<header class="hud" id="hud" hidden>
+  <div class="hud-rad">
+    <span class="hud-prickar" id="hudprickar" role="status" aria-label="Uppgifter i nivån"></span>
+    <span class="hud-stjarnor" id="stjarnrad" role="status">★ 0</span>
+    <button class="hud-knapp" id="ljudknapp" aria-label="Stäng av ljud">🔊</button>
+  </div>
+</header>
+
+<main id="spela" hidden>
+  <div class="topp">
+    <h1 class="fraga" id="fraga"></h1>
+    <p class="system" id="system"></p>
+  </div>
+
+  <div class="karta" id="karta" role="group" aria-label="Systemets delar"></div>
+
+  <div class="forklaringsrad">
+    <p class="forklaring" id="forklaring" hidden></p>
+    <button class="nasta" id="nasta" hidden>Nästa</button>
+  </div>
+</main>
+
+<section class="start" id="start">
+  <div class="start-inner">
+    <div class="kotten-ram" id="kottenstart" aria-hidden="true"></div>
+    <h1>Felsökaren</h1>
+    <p class="ingress">Ett system är en kedja av delar som jobbar ihop. Tryck på den del som frågan handlar om – och hitta felet när något inte fungerar.</p>
+    <button class="spela-knapp" id="spelaknapp">Spela</button>
+    <p class="start-niva">Tre nivåer · femton uppgifter · stjärnor för den som svarar rätt direkt</p>
+
+    <details class="vuxen">
+      <summary>För dig som är vuxen</summary>
+      <p><strong>Vad appen tränar:</strong> att känna igen delarna i tekniska system och förstå hur de samverkar – att en mast inte är ett nät, att en nätstation sänker spänningen, att ett ställverk sätter signalerna. I nivå två får eleven en ledtråd och ska resonera sig fram till var felet sitter: vad fungerar fortfarande, och vilken del återstår då?</p>
+      <p><strong>Lgr22, teknik åk 7–9:</strong> ”Hur komponenter och delsystem benämns och samverkar inom tekniska system, till exempel informations- och kommunikationsteknik och transportsystem.” (TK.7-9.2.1)</p>
+      <p><strong>Källor:</strong> beskrivningarna följer Post- och telestyrelsens och Internetstiftelsens förklaringar av mobilnät, fiber och router, Energiföretagens och Svenska kraftnäts beskrivning av elnätets nivåer och transformatorstationer, Svenskt Vattens beskrivning av vattentorn, servisledningar och reningsverk samt Trafikverkets beskrivning av ställverk och signaler.</p>
+      <p><strong>Så funkar det:</strong> tryck på en del i systemet. Rätt del blir grön och du får en förklaring som också läses upp. Fel del kostar ingenting – du får en ledtråd, och efter två fel pulserar rätt del. Ingen klocka, inget som tar slut, ingen inloggning och inga länkar ut.</p>
+      <p class="meta">Version 1 · uppdaterad 2026-12-09</p>
+    </details>
+  </div>
+</section>
+
+<section class="slut" id="niva" hidden>
+  <div class="slut-inner">
+    <div class="kotten-ram" id="kottenniva" aria-hidden="true"></div>
+    <h2 id="nivarubrik">Snyggt!</h2>
+    <p class="slutrad" id="nivarad"></p>
+    <button class="spela-knapp" id="fortsattknapp">Fortsätt</button>
+  </div>
+</section>
+
+<section class="slut" id="slut" hidden>
+  <div class="slut-inner">
+    <div class="kotten-ram" id="kottenslut" aria-hidden="true"></div>
+    <h2 id="slutrubrik">Alla nivåer är klara!</h2>
+    <p class="slutstjarnor" id="slutstjarnor">★ 0 av 15</p>
+    <p class="slutrad" id="slutrad"></p>
+    <button class="spela-knapp" id="igenknapp">Spela igen</button>
+  </div>
+</section>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
