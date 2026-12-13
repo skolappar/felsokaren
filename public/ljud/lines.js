@@ -23,7 +23,7 @@ window.__ROST = {
  "Ingen i byn får täckning, och masternas lampor har slocknat. Var sitter felet?": "8505900476",
  "Rätt! Masten ger täckning åt hela byn. När lamporna på masterna slocknar har de tappat strömmen, och då når signalen ingen mobil.": "cedf9630de",
  "Vilken del förbinder masterna med varandra?": "aba078993b",
- "Rätt! Kärnnätet är fiberförbindelserna mellan masterna och växlarna. Utan det når en mobil bara dem som står inom samma mast.": "00afb0a360",
+ "Rätt! Kärnnätet är fiberförbindelserna mellan masterna och växlarna. Utan det når en mobil bara de mobiler som har täckning från samma mast.": "00afb0a360",
  "Vilken del höjer spänningen innan elen skickas ut på kraftledningen?": "542cb98163",
  "Rätt! Hög spänning ger lägre förlust när elen färdas långt. Upptransformatorn vid kraftverket höjer spänningen, och nätstationen nära hemmen sänker den igen.": "c5a336e009",
  "Vilken del renar vattnet innan det släpps tillbaka till naturen?": "88fd2641ea",

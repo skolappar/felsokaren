@@ -147,7 +147,7 @@ window.FELSOK = {
         { namn: "Mobil", ikon: "mobil" }
       ],
       ratt: 2,
-      forklaring: "Kärnnätet är fiberförbindelserna mellan masterna och växlarna. Utan det når en mobil bara dem som står inom samma mast."
+      forklaring: "Kärnnätet är fiberförbindelserna mellan masterna och växlarna. Utan det når en mobil bara de mobiler som har täckning från samma mast."
     },
     {
       niva: 2, system: "Elnätet",
